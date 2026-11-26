@@ -1,25 +1,25 @@
 class Fmtkit < Formula
   desc "Formats and checks Go, TypeScript, JavaScript, Vue, HTML, and Markdown repositories."
   homepage "https://github.com/oullin/fmtkit"
-  version "2.7.0"
+  version "2.7.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/oullin/fmtkit/releases/download/v2.7.0/fmtkit-aarch64-apple-darwin.tar.xz"
-      sha256 "f409a662a0b83d010e1a6d7f954888116a3b5361b4c982c0da1d4f8198bb9469"
+      url "https://github.com/oullin/fmtkit/releases/download/v2.7.1/fmtkit-aarch64-apple-darwin.tar.xz"
+      sha256 "ac5bdc73eb429099015fe80ab649fb75f93e17f5f941c58e715f1dd985b8724e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oullin/fmtkit/releases/download/v2.7.0/fmtkit-x86_64-apple-darwin.tar.xz"
-      sha256 "f858918d2d894597e16f65547dac0cdf45c611b356cf506497d2a1611d13d5db"
+      url "https://github.com/oullin/fmtkit/releases/download/v2.7.1/fmtkit-x86_64-apple-darwin.tar.xz"
+      sha256 "bf146fa5ae8c945328e2a0c1294ae4fae56dd47ed408c999e579930ed77ed7e0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/oullin/fmtkit/releases/download/v2.7.0/fmtkit-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "2625955e1b9b0e4b9990a17d3bf9526d05b6df86d66f97e5772da8549ddb0ec9"
+      url "https://github.com/oullin/fmtkit/releases/download/v2.7.1/fmtkit-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7983246ad796358547776dbe8efb69e2912abba471ec9e2dd499aca7680a95ca"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oullin/fmtkit/releases/download/v2.7.0/fmtkit-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ee6e8878411beead882c5b1e0218c097aeb28e4e82262d2dc48e4e6671c3d500"
+      url "https://github.com/oullin/fmtkit/releases/download/v2.7.1/fmtkit-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "316ad7acf63b21d3242d2f36b0e6870e303053467c5bacb45f18f966c5acf380"
     end
   end
   license "MIT"
